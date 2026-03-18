@@ -1,0 +1,29 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.tencent.yolo26ncnn'
+    compileSdk 33
+    // 仅使用 jniLibs 中的预编译 so，无需再通过 CMake 编译 cpp
+    // ndkVersion "29.0.14206865"
+
+    defaultConfig {
+        applicationId "com.tencent.yolo26ncnn"
+        archivesBaseName = "$applicationId"
+
+        minSdkVersion 24
+        targetSdkVersion 35
+    }
+
+    // 打包 jniLibs/abi/ 下的 libyolo26ncnn.so
+    packaging {
+        jniLibs {
+            useLegacyPackaging true
+        }
+    }
+}
+
+dependencies {
+    implementation 'com.android.support:support-v4:24.0.0'
+}
