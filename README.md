@@ -11,7 +11,9 @@ Yolo26 model supports android deployment.
   <tr>
     <td><img src="screenshot0.png" alt="图1" style="width: 100%"/></td>
     <td><img src="screenshot1.png" alt="图2" style="width: 100%"/></td>
-    <td><img src="screenshot2.png" alt="图3" style="width: 100%"/></td>
-    <td><img src="screenshot3.png" alt="图4" style="width: 100%"/></td>
+  </tr>
+  <tr>
+    <td><img src="screenshot2.png" alt="图 3" style="width: 100%"/></td>
+    <td><img src="screenshot3.png" alt="图 4" style="width: 100%"/></td>
   </tr>
 </table>
